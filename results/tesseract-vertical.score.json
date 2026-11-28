@@ -1,0 +1,69 @@
+{
+ "rows": 24,
+ "errors": 0,
+ "median_seconds": 0.7543233633041382,
+ "cer": {
+  "all": {
+   "ALL": 0.0344
+  },
+  "kind": {
+   "vertical": 0.0344
+  },
+  "degrade": {
+   "d0": 0.0206,
+   "d1": 0.0221,
+   "d2": 0.0314,
+   "d3": 0.0632
+  }
+ },
+ "table_recall": {
+  "all": {},
+  "kind": {},
+  "degrade": {}
+ },
+ "table_f1": {
+  "all": {},
+  "kind": {},
+  "degrade": {}
+ },
+ "field": {
+  "all": {},
+  "kind": {},
+  "degrade": {}
+ },
+ "worst_pages": [
+  [
+   "vertical-d3-03",
+   0.1278
+  ],
+  [
+   "vertical-d3-02",
+   0.0746
+  ],
+  [
+   "vertical-d3-01",
+   0.0744
+  ],
+  [
+   "vertical-d2-04",
+   0.0444
+  ],
+  [
+   "vertical-d3-04",
+   0.0431
+  ],
+  [
+   "vertical-d0-01",
+   0.0407
+  ],
+  [
+   "vertical-d2-03",
+   0.0397
+  ],
+  [
+   "vertical-d3-00",
+   0.0351
+  ]
+ ],
+ "median_cer": 0.0272
+}

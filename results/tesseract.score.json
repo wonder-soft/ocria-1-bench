@@ -1,0 +1,108 @@
+{
+ "rows": 48,
+ "errors": 0,
+ "median_seconds": 1.7327193021774292,
+ "cer": {
+  "all": {
+   "ALL": 0.2368
+  },
+  "kind": {
+   "estimate": 0.6369,
+   "form": 0.2136,
+   "invoice": 0.2802,
+   "ledger": 0.1743,
+   "memo": 0.0797,
+   "vertical": 0.0363
+  },
+  "degrade": {
+   "d0": 0.1904,
+   "d1": 0.1579,
+   "d2": 0.1655,
+   "d3": 0.4335
+  }
+ },
+ "table_recall": {
+  "all": {
+   "ALL": 0.0
+  },
+  "kind": {
+   "estimate": 0.0,
+   "invoice": 0.0,
+   "ledger": 0.0
+  },
+  "degrade": {
+   "d0": 0.0,
+   "d1": 0.0,
+   "d2": 0.0,
+   "d3": 0.0
+  }
+ },
+ "table_f1": {
+  "all": {
+   "ALL": 0.0
+  },
+  "kind": {
+   "estimate": 0.0,
+   "invoice": 0.0,
+   "ledger": 0.0
+  },
+  "degrade": {
+   "d0": 0.0,
+   "d1": 0.0,
+   "d2": 0.0,
+   "d3": 0.0
+  }
+ },
+ "field": {
+  "all": {
+   "ALL": 0.6786
+  },
+  "kind": {
+   "estimate": 0.5833,
+   "form": 0.9167,
+   "invoice": 0.5714,
+   "memo": 1
+  },
+  "degrade": {
+   "d0": 0.75,
+   "d1": 0.8214,
+   "d2": 0.6786,
+   "d3": 0.4643
+  }
+ },
+ "worst_pages": [
+  [
+   "estimate-d3-00",
+   0.8588
+  ],
+  [
+   "estimate-d3-01",
+   0.768
+  ],
+  [
+   "estimate-d0-00",
+   0.68
+  ],
+  [
+   "estimate-d2-01",
+   0.6704
+  ],
+  [
+   "estimate-d2-00",
+   0.6291
+  ],
+  [
+   "ledger-d3-00",
+   0.6156
+  ],
+  [
+   "ledger-d3-01",
+   0.591
+  ],
+  [
+   "estimate-d0-01",
+   0.5909
+  ]
+ ],
+ "median_cer": 0.1366
+}

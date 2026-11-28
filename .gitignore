@@ -1,0 +1,15 @@
+# 生成物・取得物（コミットしない）
+ocr/data/
+ocr/fonts/
+ocr/vendor/
+.env
+.env.*
+*.pem
+*.key
+# 重み
+*.gguf
+*.safetensors
+models/
+__pycache__/
+*.pyc
+.DS_Store
